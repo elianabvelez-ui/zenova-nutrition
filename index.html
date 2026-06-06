@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Zenova Nutrition - Suplementos nutricionales, vitaminas, proteínas y asesorías especializadas para potenciar tu rendimiento y bienestar.">
+  <meta name="keywords" content="suplementos, nutrición deportiva, proteínas, creatinas, vitaminas, aminoácidos, quemadores, ganadores de peso, pre entrenos, asesorías nutricionales">
+  <meta name="author" content="Zenova Nutrition">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Zenova Nutrition - Potencia tu rendimiento">
+  <meta property="og:description" content="Suplementos nutricionales, vitaminas y asesorías especializadas para alcanzar tus objetivos.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.zenovanutrition.com">
+
+  <title>Zenova Nutrition - Suplementos Nutricionales Deportivos</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- AOS CSS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+
+  <!-- Favicon (SVG inline) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💪</text></svg>">
+</head>
+
+<body>
+
+  <!-- ============================================= -->
+  <!-- PRELOADER                                      -->
+  <!-- ============================================= -->
+  <div id="preloader">
+    <div class="preloader-logo">
+      <i class="fas fa-dumbbell"></i>
+    </div>
+    <div class="preloader-text">Zenova Nutrition</div>
+    <div class="preloader-bar">
+      <div class="preloader-bar-inner"></div>
+    </div>
+  </div>
+
+  <!-- ============================================= -->
+  <!-- SEARCH OVERLAY                                 -->
+  <!-- ============================================= -->
+  <div class="search-overlay" id="searchOverlay">
+    <button class="search-overlay-close" id="searchClose" aria-label="Cerrar búsqueda">
+      <i class="fas fa-times"></i>
+    </button>
+    <div class="search-overlay-inner">
+      <h3 style="color: #fff; font-family: 'Montserrat', sans-serif; font-weight: 700; margin-bottom: 25px;">¿Qué estás buscando?</h3>
+      <input type="text" id="searchInput" placeholder="Buscar productos, categorías..." autofocus>
+      <p style="color: rgba(255,255,255,0.4); margin-top: 15px; font-size: 0.85rem;">
+        <i class="fas fa-search"></i> Presiona Enter para buscar
+      </p>
+    </div>
+  </div>
+
+  <!-- ============================================= -->
+  <!-- SCROLL TO TOP BUTTON                           -->
+  <!-- ============================================= -->
+  <button id="scroll-top" aria-label="Volver arriba">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- ============================================= -->
+  <!-- FLOATING CART BUTTON (Mobile)                  -->
+  <!-- ============================================= -->
+  <button class="cart-float-btn" id="cartFloatBtn" aria-label="Carrito">
+    <i class="fas fa-shopping-bag"></i>
+    <span class="cart-float-badge" id="cartFloatBadge">0</span>
+  </button>
+
+  <!-- ============================================= -->
+  <!-- NOTIFICATION TOAST                             -->
+  <!-- ============================================= -->
+  <div class="notification-toast" id="notificationToast">
+    <i class="fas fa-check-circle"></i>
+    <div class="notification-toast-text">
+      <h6>Producto agregado</h6>
+      <p id="notificationMsg">Se agregó al carrito correctamente.</p>
+    </div>
+  </div>
+
+  <!-- ============================================= -->
+  <!-- TOP BAR                                        -->
+  <!-- ============================================= -->
+  <div class="top-bar">
+    <div class="container">
+      <div class="top-bar-contact">
+        <span><i class="fas fa-phone-alt"></i> +57 311 883 5153</span>
+        <span><i class="fab fa-whatsapp"></i> +57 314 730 7875</span>
+        <span><i class="fas fa-envelope"></i> info@zenovanutrition.com</span>
+      </div>
+      <div class="top-bar-social">
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================= -->
+  <!-- HEADER / NAVBAR                                -->
+  <!-- ============================================= -->
+  <header class="main-header" id="mainHeader">
+    <nav class="navbar navbar-expand-lg">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <img src="assets/images/logo zn.png" alt="Zenova Nutrition" height="45">
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain"
+                aria-controls="navbarMain" aria-expanded="false" aria-label="Abrir menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarMain">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item">
+              <a class="nav-link active" href="index.html">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="views/products.html">Productos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="views/categories.html">Categorías</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="views/plans.html">Planes</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="views/blog.html">Blog</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="views/about.html">Nosotros</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="views/contact.html">Contacto</a>
+            </li>
+          </ul>
+
+          <div class="header-actions">
+            <button class="search-toggle" id="searchToggle" aria-label="Buscar">
+              <i class="fas fa-search"></i>
+            </button>
+            <a href="views/cart.html" class="header-action-btn" aria-label="Carrito">
+              <i class="fas fa-shopping-bag"></i>
+              <span class="cart-badge" id="cartBadge">0</span>
+            </a>
+            <a href="#" class="header-action-btn" aria-label="Mi cuenta">
+              <i class="fas fa-user"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ============================================= -->
+  <!-- HERO SECTION                                   -->
+  <!-- ============================================= -->
+  <section class="hero" id="hero">
+    <div class="hero-overlay"></div>
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6" data-aos="fade-right" data-aos-duration="1000">
+          <div class="hero-badge">
+            <i class="fas fa-bolt"></i> Nueva Temporada 2026
+          </div>
+          <h1 class="hero-title">
+            Renueva tu energía.<br>
+            <span>Potencia tu rendimiento.</span>
+          </h1>
+          <p class="hero-subtitle">
+            Suplementos nutricionales, vitaminas y asesorías especializadas para alcanzar tus objetivos fitness y de bienestar integral.
+          </p>
+          <div class="hero-buttons">
+            <a href="views/products.html" class="btn-zenova-primary">
+              <i class="fas fa-shopping-cart"></i> Comprar ahora
+            </a>
+            <a href="views/contact.html" class="btn-zenova-secondary">
+              <i class="fas fa-comment-dots"></i> Solicitar asesoría
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <h3>+<span>15,000</span></h3>
+              <p>Clientes satisfechos</p>
+            </div>
+            <div class="hero-stat">
+              <h3>+<span>200</span></h3>
+              <p>Productos disponibles</p>
+            </div>
+            <div class="hero-stat">
+              <h3><span>98</span>%</h3>
+              <p>Recomendación</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6" data-aos="fade-left" data-aos-duration="1000">
+          <div class="hero-image-container">
+            <div class="hero-image-placeholder">
+              <i class="fas fa-dumbbell"></i>
+              <span>Producto Destacado</span>
+            </div>
+            <!-- Floating cards -->
+            <div class="floating-card floating-card-1">
+              <div class="floating-card-icon">
+                <i class="fas fa-truck"></i>
+              </div>
+              <div class="floating-card-text">
+                <h6>Envíos Nacionales</h6>
+                <small>A toda Colombia</small>
+              </div>
+            </div>
+            <div class="floating-card floating-card-2">
+              <div class="floating-card-icon">
+                <i class="fas fa-shield-alt"></i>
+              </div>
+              <div class="floating-card-text">
+                <h6>Productos Originales</h6>
+                <small>100% garantizados</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================= -->
+  <!-- CATEGORIES SECTION                             -->
+  <!-- ============================================= -->
+  <section class="categories-section section-padding" id="categories">
+    <div class="container">
+      <div class="text-center" data-aos="fade-up">
+        <div class="section-divider"></div>
+        <h2 class="section-title">Categorías Destacadas</h2>
+        <p class="section-subtitle">Explora nuestra amplia variedad de suplementos y servicios diseñados para cada objetivo</p>
+      </div>
+      <div class="row g-3" id="categoriesContainer">
+        <!-- Categories will be rendered by products.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================= -->
+  <!-- FEATURED PRODUCTS SECTION                      -->
+  <!-- ============================================= -->
+  <section class="products-section section-padding" id="products">
+    <div class="container">
+      <div class="text-center" data-aos="fade-up">
+        <div class="section-divider"></div>
+        <h2 class="section-title">Productos Destacados</h2>
+        <p class="section-subtitle">Los más vendidos y mejor calificados por nuestra comunidad</p>
+      </div>
+      <div class="row g-4" id="featuredProducts">
+        <!-- Products will be rendered by products.js -->
+      </div>
+      <div class="text-center mt-4" data-aos="fade-up">
+        <a href="views/products.html" class="btn-zenova-outline">
+          <i class="fas fa-th-large"></i> Ver todos los productos
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================= -->
+  <!-- BENEFITS SECTION                               -->
+  <!-- ============================================= -->
+  <section class="benefits-section section-padding" id="benefits">
+    <div class="container">
+      <div class="text-center" data-aos="fade-up">
+        <div class="section-divider"></div>
+        <h2 class="section-title">¿Por qué elegir Zenova?</h2>
+        <p class="section-subtitle">Calidad, confianza y resultados respaldan cada uno de nuestros productos</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-6 col-md-4 col-lg" data-aos="fade-up" data-aos-delay="0">
+          <div class="benefit-card">
+            <div class="benefit-icon"><i class="fas fa-certificate"></i></div>
+            <h5>Productos Originales</h5>
+            <p>Importados directamente con garantía de autenticidad y calidad</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg" data-aos="fade-up" data-aos-delay="100">
+          <div class="benefit-card">
+            <div class="benefit-icon"><i class="fas fa-truck"></i></div>
+            <h5>Envíos Nacionales</h5>
+            <p>Entregas rápidas y seguras a todo el territorio colombiano</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg" data-aos="fade-up" data-aos-delay="200">
+          <div class="benefit-card">
+            <div class="benefit-icon"><i class="fas fa-user-md"></i></div>
+            <h5>Asesoría Personalizada</h5>
+            <p>Expertos en nutrición deportiva para guiarte en tu objetivo</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg" data-aos="fade-up" data-aos-delay="300">
+          <div class="benefit-card">
+            <div class="benefit-icon"><i class="fas fa-lock"></i></div>
+            <h5>Pagos Seguros</h5>
+            <p>Plataforma cifrada con múltiples métodos de pago disponibles</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg" data-aos="fade-up" data-aos-delay="400">
+          <div class="benefit-card">
+            <div class="benefit-icon"><i class="fas fa-medal"></i></div>
+            <h5>Garantía de Calidad</h5>
+            <p>Productos certificados con los más altos estándares</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================= -->
+  <!-- PLANS SECTION                                  -->
+  <!-- ============================================= -->
+  <section class="plans-section section-padding" id="plans">
+    <div class="container">
+      <div class="text-center" data-aos="fade-up">
+        <div class="section-divider"></div>
+        <h2 class="section-title">Planes Nutricionales</h2>
+        <p class="section-subtitle">Programas diseñados por expertos para cada meta y estilo de vida</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="0">
+          <div class="plan-card">
+            <div class="plan-header">
+              <h4>Pérdida de Peso</h4>
+              <div class="plan-price">
+                <span class="currency">$</span>89<span class="period">/mes</span>
+              </div>
+            </div>
+            <div class="plan-body">
+              <ul class="plan-features">
+                <li><i class="fas fa-check"></i> Plan alimenticio personalizado</li>
+                <li><i class="fas fa-check"></i> Suplementos quemadores incluidos</li>
+                <li><i class="fas fa-check"></i> Seguimiento semanal</li>
+                <li><i class="fas fa-check"></i> App de monitoreo</li>
+                <li><i class="fas fa-times"></i> Asesoría 1:1 ilimitada</li>
+              </ul>
+              <a href="views/plans.html" class="btn-zenova-outline w-100 justify-content-center">Ver plan</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+          <div class="plan-card featured">
+            <span class="plan-badge">MÁS POPULAR</span>
+            <div class="plan-header">
+              <h4>Ganancia Muscular</h4>
+              <div class="plan-price">
+                <span class="currency">$</span>129<span class="period">/mes</span>
+              </div>
+            </div>
+            <div class="plan-body">
+              <ul class="plan-features">
+                <li><i class="fas fa-check"></i> Plan alimenticio personalizado</li>
+                <li><i class="fas fa-check"></i> Proteínas y creatinas incluidas</li>
+                <li><i class="fas fa-check"></i> Rutina de entrenamiento</li>
+                <li><i class="fas fa-check"></i> Seguimiento quincenal</li>
+                <li><i class="fas fa-check"></i> Asesoría 1:1 ilimitada</li>
+              </ul>
+              <a href="views/plans.html" class="btn-zenova-primary w-100 justify-content-center">Ver plan</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+          <div class="plan-card">
+            <div class="plan-header">
+              <h4>Rendimiento Deportivo</h4>
+              <div class="plan-price">
+                <span class="currency">$</span>149<span class="period">/mes</span>
+              </div>
+            </div>
+            <div class="plan-body">
+              <ul class="plan-features">
+                <li><i class="fas fa-check"></i> Plan nutricional deportivo</li>
+                <li><i class="fas fa-check"></i> Pre-entrenos y aminoácidos</li>
+                <li><i class="fas fa-check"></i> Evaluación de rendimiento</li>
+                <li><i class="fas fa-check"></i> Seguimiento semanal</li>
+                <li><i class="fas fa-check"></i> Asesoría 1:1 ilimitada</li>
+              </ul>
+              <a href="views/plans.html" class="btn-zenova-outline w-100 justify-content-center">Ver plan</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+          <div class="plan-card">
+            <div class="plan-header">
+              <h4>Bienestar Integral</h4>
+              <div class="plan-price">
+                <span class="currency">$</span>69<span class="period">/mes</span>
+              </div>
+            </div>
+            <div class="plan-body">
+              <ul class="plan-features">
+                <li><i class="fas fa-check"></i> Plan de alimentación balanceada</li>
+                <li><i class="fas fa-check"></i> Vitaminas y minerales</li>
+                <li><i class="fas fa-check"></i> Seguimiento mensual</li>
+                <li><i class="fas fa-check"></i> Guía de hábitos saludables</li>
+                <li><i class="fas fa-times"></i> Asesoría 1:1 ilimitada</li>
+              </ul>
+              <a href="views/plans.html" class="btn-zenova-outline w-100 justify-content-center">Ver plan</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================= -->
+  <!-- TESTIMONIALS SECTION                           -->
+  <!-- ============================================= -->
+  <section class="testimonials-section section-padding" id="testimonials">
+    <div class="container">
+      <div class="text-center" data-aos="fade-up">
+        <div class="section-divider" style="background: var(--color-highlight);"></div>
+        <h2 class="section-title">Lo que dicen nuestros clientes</h2>
+        <p class="section-subtitle">Historias reales de transformación y resultados</p>
+      </div>
+      <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel" data-aos="fade-up">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <div class="row justify-content-center">
+              <div class="col-md-8 col-lg-6">
+                <div class="testimonial-card">
+                  <div class="testimonial-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                  </div>
+                  <p class="testimonial-text">
+                    "Desde que empecé con el plan de ganancia muscular de Zenova, mi rendimiento en el gym mejoró notablemente. Los productos son de primera calidad y la asesoría es increíble."
+                  </p>
+                  <div class="testimonial-author">
+                    <div class="testimonial-avatar">CM</div>
+                    <div>
+                      <p class="testimonial-name">Carlos Méndez</p>
+                      <p class="testimonial-role">Atleta Fitness</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="row justify-content-center">
+              <div class="col-md-8 col-lg-6">
+                <div class="testimonial-card">
+                  <div class="testimonial-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                  </div>
+                  <p class="testimonial-text">
+                    "Los pre-entrenos de Zenova son los mejores que he probado. Energía limpia sin ese bajón después del entrenamiento. 100% recomendados."
+                  </p>
+                  <div class="testimonial-author">
+                    <div class="testimonial-avatar">AG</div>
+                    <div>
+                      <p class="testimonial-name">Andrea Gómez</p>
+                      <p class="testimonial-role">CrossFit Coach</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="row justify-content-center">
+              <div class="col-md-8 col-lg-6">
+                <div class="testimonial-card">
+                  <div class="testimonial-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                  </div>
+                  <p class="testimonial-text">
+                    "Gracias al plan de pérdida de peso y los quemadores logré bajar 12 kilos en 3 meses. El acompañamiento nutricional marcó la diferencia."
+                  </p>
+                  <div class="testimonial-author">
+                    <div class="testimonial-avatar">LR</div>
+                    <div>
+                      <p class="testimonial-name">Laura Rincón</p>
+                      <p class="testimonial-role">Nutricionista</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Siguiente</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================= -->
+  <!-- BLOG PREVIEW SECTION                           -->
+  <!-- ============================================= -->
+  <section class="section-padding" id="blog">
+    <div class="container">
+      <div class="text-center" data-aos="fade-up">
+        <div class="section-divider"></div>
+        <h2 class="section-title">Últimos del Blog</h2>
+        <p class="section-subtitle">Consejos, guías y novedades sobre nutrición deportiva y bienestar</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="0">
+          <div class="blog-card">
+            <div class="blog-image">
+              <i class="fas fa-apple-alt"></i>
+              <span class="blog-category-badge">Nutrición</span>
+            </div>
+            <div class="blog-body">
+              <div class="blog-date"><i class="far fa-calendar-alt"></i> 2 Junio, 2026</div>
+              <h5 class="blog-title">Guía completa de nutrición deportiva para principiantes</h5>
+              <p class="blog-excerpt">Todo lo que necesitas saber para empezar tu camino hacia un mejor rendimiento físico.</p>
+              <a href="views/blog.html" class="blog-link">Leer más <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+          <div class="blog-card">
+            <div class="blog-image">
+              <i class="fas fa-pills"></i>
+              <span class="blog-category-badge">Suplementación</span>
+            </div>
+            <div class="blog-body">
+              <div class="blog-date"><i class="far fa-calendar-alt"></i> 28 Mayo, 2026</div>
+              <h5 class="blog-title">Suplementación inteligente: cómo elegir lo que realmente necesitas</h5>
+              <p class="blog-excerpt">Aprende a identificar qué suplementos se alinean con tus objetivos y evita gastos innecesarios.</p>
+              <a href="views/blog.html" class="blog-link">Leer más <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+          <div class="blog-card">
+            <div class="blog-image">
+              <i class="fas fa-heartbeat"></i>
+              <span class="blog-category-badge">Bienestar</span>
+            </div>
+            <div class="blog-body">
+              <div class="blog-date"><i class="far fa-calendar-alt"></i> 20 Mayo, 2026</div>
+              <h5 class="blog-title">5 hábitos saludables que transformarán tu calidad de vida</h5>
+              <p class="blog-excerpt">Pequeños cambios diarios que generan grandes resultados en tu salud física y mental.</p>
+              <a href="views/blog.html" class="blog-link">Leer más <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+          <div class="blog-card">
+            <div class="blog-image">
+              <i class="fas fa-running"></i>
+              <span class="blog-category-badge">Entrenamiento</span>
+            </div>
+            <div class="blog-body">
+              <div class="blog-date"><i class="far fa-calendar-alt"></i> 15 Mayo, 2026</div>
+              <h5 class="blog-title">Entrenamiento y recuperación: la clave del progreso real</h5>
+              <p class="blog-excerpt">Descubre por qué descansar es tan importante como entrenar y cómo optimizar tu recuperación.</p>
+              <a href="views/blog.html" class="blog-link">Leer más <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-4" data-aos="fade-up">
+        <a href="views/blog.html" class="btn-zenova-outline">
+          <i class="fas fa-newspaper"></i> Ver más artículos
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================= -->
+  <!-- PROMO BANNER                                   -->
+  <!-- ============================================= -->
+  <section class="promo-banner section-padding" id="promo">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-7" data-aos="fade-right">
+          <div class="promo-content">
+            <div class="promo-badge">
+              <i class="fas fa-tag"></i> OFERTA LIMITADA
+            </div>
+            <h2 class="promo-title">Obtén hasta 30% de descuento en suplementos seleccionados</h2>
+            <p class="promo-text">Aprovecha nuestros precios especiales en productos premium. Stock limitado — no dejes pasar esta oportunidad.</p>
+            <a href="views/products.html" class="btn-zenova-accent">
+              <i class="fas fa-fire"></i> Ver promociones
+            </a>
+          </div>
+        </div>
+        <div class="col-lg-5 text-center" data-aos="fade-left">
+          <div class="promo-image-placeholder">
+            <i class="fas fa-gift"></i>
+            <span>Oferta especial 30%</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================= -->
+  <!-- CONTACT SECTION                                -->
+  <!-- ============================================= -->
+  <section class="contact-section section-padding" id="contact">
+    <div class="container">
+      <div class="text-center" data-aos="fade-up">
+        <div class="section-divider"></div>
+        <h2 class="section-title">Contáctanos</h2>
+        <p class="section-subtitle">Estamos aquí para resolver tus dudas y ayudarte a encontrar lo que necesitas</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-lg-7" data-aos="fade-right">
+          <div class="contact-form-wrapper">
+            <form id="contactForm">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="contactName" class="form-label">Nombre completo</label>
+                  <input type="text" class="form-control" id="contactName" placeholder="Tu nombre" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="contactEmail" class="form-label">Correo electrónico</label>
+                  <input type="email" class="form-control" id="contactEmail" placeholder="correo@ejemplo.com" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="contactPhone" class="form-label">Teléfono</label>
+                  <input type="tel" class="form-control" id="contactPhone" placeholder="+57 300 123 4567">
+                </div>
+                <div class="col-md-6">
+                  <label for="contactSubject" class="form-label">Asunto</label>
+                  <select class="form-select" id="contactSubject">
+                    <option value="">Selecciona una opción</option>
+                    <option value="consulta">Consulta general</option>
+                    <option value="pedido">Información de pedido</option>
+                    <option value="asesoria">Solicitar asesoría</option>
+                    <option value="sugerencia">Sugerencia</option>
+                    <option value="reclamo">Reclamo</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label for="contactMessage" class="form-label">Mensaje</label>
+                  <textarea class="form-control" id="contactMessage" rows="4" placeholder="Escribe tu mensaje aquí..." required></textarea>
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn-zenova-primary">
+                    <i class="fas fa-paper-plane"></i> Enviar mensaje
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+        <div class="col-lg-5" data-aos="fade-left">
+          <div class="contact-info-card">
+            <h4 style="font-weight: 700; margin-bottom: 25px; color: var(--color-dark);">Información de contacto</h4>
+            <div class="contact-info-item">
+              <div class="contact-info-icon"><i class="fab fa-whatsapp"></i></div>
+              <div class="contact-info-text">
+                <h6>WhatsApp</h6>
+                <p>+57 314 730 7875</p>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-info-icon"><i class="fas fa-phone-alt"></i></div>
+              <div class="contact-info-text">
+                <h6>Servicio al Cliente</h6>
+                <p>+57 311 883 5153</p>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-info-icon"><i class="fas fa-envelope"></i></div>
+              <div class="contact-info-text">
+                <h6>Correo Electrónico</h6>
+                <p>info@zenovanutrition.com</p>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-info-icon"><i class="fas fa-globe"></i></div>
+              <div class="contact-info-text">
+                <h6>Sitio Web</h6>
+                <p>www.zenovanutrition.com</p>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-info-icon"><i class="fas fa-clock"></i></div>
+              <div class="contact-info-text">
+                <h6>Horario de Atención</h6>
+                <p>Lun - Sáb: 8:00 AM - 7:00 PM</p>
+              </div>
+            </div>
+            <hr style="opacity: 0.1;">
+            <p style="font-size: 0.88rem; color: var(--color-gray-light);">
+              <i class="fas fa-reply-all" style="color: var(--color-primary);"></i>
+              Respondemos en menos de 2 horas en horario laboral.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================= -->
+  <!-- FOOTER                                         -->
+  <!-- ============================================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row g-4">
+        <!-- Brand Column -->
+        <div class="col-lg-4">
+          <div class="footer-brand">
+            <span class="brand-icon"><i class="fas fa-dumbbell"></i></span>
+            ZENOVA NUTRITION
+          </div>
+          <p class="footer-description">
+            Somos una marca colombiana especializada en suplementos nutricionales deportivos de alta calidad. Transformamos vidas a través de la nutrición inteligente y el acompañamiento profesional.
+          </p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+          <div class="newsletter-form">
+            <input type="email" placeholder="Tu correo electrónico" aria-label="Email para newsletter">
+            <button type="submit"><i class="fas fa-paper-plane"></i></button>
+          </div>
+        </div>
+
+        <!-- Products Column -->
+        <div class="col-6 col-md-3 col-lg-2">
+          <h5>Productos</h5>
+          <ul class="footer-links">
+            <li><a href="views/products.html?category=proteinas"><i class="fas fa-chevron-right"></i> Proteínas</a></li>
+            <li><a href="views/products.html?category=creatinas"><i class="fas fa-chevron-right"></i> Creatinas</a></li>
+            <li><a href="views/products.html?category=vitaminas"><i class="fas fa-chevron-right"></i> Vitaminas</a></li>
+            <li><a href="views/products.html?category=aminoacidos"><i class="fas fa-chevron-right"></i> Aminoácidos</a></li>
+            <li><a href="views/products.html?category=quemadores"><i class="fas fa-chevron-right"></i> Quemadores</a></li>
+            <li><a href="views/products.html?category=ganadores"><i class="fas fa-chevron-right"></i> Ganadores</a></li>
+            <li><a href="views/products.html?category=preentrenos"><i class="fas fa-chevron-right"></i> Pre entrenos</a></li>
+            <li><a href="views/plans.html"><i class="fas fa-chevron-right"></i> Asesorías</a></li>
+          </ul>
+        </div>
+
+        <!-- Company Column -->
+        <div class="col-6 col-md-3 col-lg-2">
+          <h5>Empresa</h5>
+          <ul class="footer-links">
+            <li><a href="views/about.html"><i class="fas fa-chevron-right"></i> Nosotros</a></li>
+            <li><a href="views/contact.html"><i class="fas fa-chevron-right"></i> Contacto</a></li>
+            <li><a href="views/blog.html"><i class="fas fa-chevron-right"></i> Blog</a></li>
+            <li><a href="views/categories.html"><i class="fas fa-chevron-right"></i> Categorías</a></li>
+            <li><a href="views/products.html"><i class="fas fa-chevron-right"></i> Tienda</a></li>
+          </ul>
+        </div>
+
+        <!-- Help Column -->
+        <div class="col-6 col-md-3 col-lg-2">
+          <h5>Ayuda</h5>
+          <ul class="footer-links">
+            <li><a href="#">Preguntas frecuentes</a></li>
+            <li><a href="#">Política de privacidad</a></li>
+            <li><a href="#">Términos y condiciones</a></li>
+            <li><a href="#">Envíos y devoluciones</a></li>
+            <li><a href="#">Métodos de pago</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Column -->
+        <div class="col-6 col-md-3 col-lg-2">
+          <h5>Contacto</h5>
+          <ul class="footer-contact">
+            <li>
+              <i class="fab fa-whatsapp"></i>
+              <a href="https://wa.me/573147307875" target="_blank">+57 314 730 7875</a>
+            </li>
+            <li>
+              <i class="fas fa-phone-alt"></i>
+              +57 311 883 5153
+            </li>
+            <li>
+              <i class="fas fa-envelope"></i>
+              info@zenovanutrition.com
+            </li>
+            <li>
+              <i class="fas fa-globe"></i>
+              www.zenovanutrition.com
+            </li>
+          </ul>
+          <div class="footer-payment-icons">
+            <i class="fab fa-cc-visa" title="Visa"></i>
+            <i class="fab fa-cc-mastercard" title="Mastercard"></i>
+            <i class="fab fa-cc-amex" title="American Express"></i>
+            <i class="fas fa-credit-card" title="PSE"></i>
+            <i class="fab fa-paypal" title="PayPal"></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Zenova Nutrition. Todos los derechos reservados.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Política de privacidad</a>
+          <a href="#">Términos y condiciones</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================= -->
+  <!-- SCRIPTS                                        -->
+  <!-- ============================================= -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/main.js"></script>
+
+</body>
+</html>

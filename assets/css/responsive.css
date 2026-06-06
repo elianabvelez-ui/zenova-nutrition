@@ -1,0 +1,464 @@
+/* ============================================
+   ZENOVA NUTRITION - Responsive Styles
+   Mobile & Tablet Media Queries
+   ============================================ */
+
+/* ----- LARGE DESKTOP (≥1400px) ----- */
+@media (min-width: 1400px) {
+  .hero-title {
+    font-size: 4.2rem;
+  }
+
+  .container {
+    max-width: 1240px;
+  }
+}
+
+/* ----- DESKTOP (≥1200px) ----- */
+@media (min-width: 1200px) and (max-width: 1399px) {
+  .hero-title {
+    font-size: 3.5rem;
+  }
+}
+
+/* ----- TABLET LANDSCAPE / SMALL DESKTOP (≥992px to 1199px) ----- */
+@media (min-width: 992px) and (max-width: 1199px) {
+  .hero-title {
+    font-size: 2.8rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1rem;
+  }
+
+  .floating-card-1 {
+    right: -5%;
+  }
+
+  .floating-card-2 {
+    left: -5%;
+  }
+
+  .section-padding {
+    padding: 70px 0;
+  }
+
+  .promo-title {
+    font-size: 2rem;
+  }
+}
+
+/* ----- TABLET PORTRAIT (768px to 991px) ----- */
+@media (max-width: 991px) {
+  :root {
+    --header-height: 70px;
+  }
+
+  .top-bar {
+    display: none;
+  }
+
+  .navbar-nav {
+    background: var(--color-white);
+    padding: 15px 0;
+    margin-top: 10px;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-lg);
+  }
+
+  .nav-link {
+    padding: 10px 20px !important;
+    border-bottom: 1px solid var(--color-gray-bg);
+  }
+
+  .nav-link:last-child {
+    border-bottom: none;
+  }
+
+  .nav-link::after {
+    display: none;
+  }
+
+  .header-actions .header-action-btn:not(.search-toggle) {
+    display: none;
+  }
+
+  .hero {
+    min-height: auto;
+    padding: 120px 0 80px;
+  }
+
+  .hero-title {
+    font-size: 2.4rem;
+  }
+
+  .hero-subtitle {
+    font-size: 0.95rem;
+  }
+
+  .hero-image-container {
+    margin-top: 40px;
+  }
+
+  .hero-image-placeholder {
+    max-width: 350px;
+  }
+
+  .floating-card-1 {
+    right: 5%;
+    top: 10%;
+  }
+
+  .floating-card-2 {
+    left: 5%;
+    bottom: 15%;
+  }
+
+  .hero-stats {
+    gap: 25px;
+    flex-wrap: wrap;
+  }
+
+  .section-padding {
+    padding: 60px 0;
+  }
+
+  .section-title {
+    font-size: 1.8rem;
+  }
+
+  .plan-card.featured {
+    transform: none;
+  }
+
+  .plan-card.featured:hover {
+    transform: translateY(-8px);
+  }
+
+  .promo-title {
+    font-size: 1.8rem;
+  }
+
+  .promo-image-placeholder {
+    max-width: 280px;
+    margin-top: 30px;
+  }
+
+  .contact-form-wrapper,
+  .contact-info-card {
+    padding: 25px;
+  }
+
+  .footer h5 {
+    margin-top: 25px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-social {
+    justify-content: center;
+  }
+
+  .cart-float-btn {
+    display: flex;
+  }
+
+  .notification-toast {
+    right: 15px;
+    left: 15px;
+    max-width: none;
+  }
+}
+
+/* ----- MOBILE LANDSCAPE (576px to 767px) ----- */
+@media (max-width: 767px) {
+  .hero-title {
+    font-size: 1.9rem;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .hero-buttons .btn-zenova-primary,
+  .hero-buttons .btn-zenova-secondary {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .hero-stats {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .hero-stat {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .hero-stat h3 {
+    font-size: 1.4rem;
+  }
+
+  .section-title {
+    font-size: 1.5rem;
+  }
+
+  .section-subtitle {
+    font-size: 0.9rem;
+    margin-bottom: 30px;
+  }
+
+  .product-card .product-actions {
+    flex-direction: column;
+  }
+
+  .promo-title {
+    font-size: 1.5rem;
+  }
+
+  .promo-text {
+    font-size: 0.9rem;
+  }
+
+  .plan-header {
+    padding: 25px 20px 15px;
+  }
+
+  .plan-body {
+    padding: 20px 20px 25px;
+  }
+
+  .plan-price {
+    font-size: 2rem;
+  }
+
+  .testimonial-card {
+    padding: 25px 20px;
+    margin: 10px;
+  }
+
+  .blog-image {
+    height: 170px;
+  }
+
+  .contact-form-wrapper {
+    padding: 20px;
+  }
+
+  .product-image-wrapper {
+    height: 180px;
+  }
+
+  .product-image-wrapper i {
+    font-size: 3rem;
+  }
+
+  .footer-payment-icons {
+    justify-content: center;
+  }
+}
+
+/* ----- MOBILE PORTRAIT (<576px) ----- */
+@media (max-width: 575px) {
+  .hero-title {
+    font-size: 1.6rem;
+  }
+
+  .hero-subtitle {
+    font-size: 0.88rem;
+  }
+
+  .hero-badge {
+    font-size: 0.75rem;
+    padding: 6px 14px;
+  }
+
+  .hero-image-placeholder {
+    max-width: 240px;
+  }
+
+  .hero-image-placeholder i {
+    font-size: 3.5rem;
+  }
+
+  .floating-card {
+    padding: 8px 12px;
+  }
+
+  .floating-card-icon {
+    width: 32px;
+    height: 32px;
+    font-size: 0.8rem;
+  }
+
+  .floating-card-text h6 {
+    font-size: 0.75rem;
+  }
+
+  .floating-card-text small {
+    font-size: 0.65rem;
+  }
+
+  .floating-card-1 {
+    top: 8%;
+    right: 0%;
+  }
+
+  .floating-card-2 {
+    bottom: 12%;
+    left: 0%;
+  }
+
+  .section-title {
+    font-size: 1.3rem;
+  }
+
+  .section-padding {
+    padding: 50px 0;
+  }
+
+  .category-card {
+    padding: 20px 15px;
+  }
+
+  .category-icon {
+    width: 55px;
+    height: 55px;
+    font-size: 1.4rem;
+  }
+
+  .benefit-card {
+    padding: 20px 15px;
+  }
+
+  .benefit-icon {
+    width: 60px;
+    height: 60px;
+    font-size: 1.5rem;
+  }
+
+  .promo-title {
+    font-size: 1.3rem;
+  }
+
+  .promo-content {
+    text-align: center;
+  }
+
+  .promo-content .promo-badge {
+    margin: 0 auto 15px;
+  }
+
+  .promo-text {
+    margin: 0 auto 25px;
+  }
+
+  .promo-content .btn-zenova-accent {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .product-name {
+    font-size: 0.88rem;
+    min-height: 36px;
+  }
+
+  .product-price {
+    font-size: 1.1rem;
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+  }
+
+  .newsletter-form button {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .cart-float-btn {
+    width: 48px;
+    height: 48px;
+    font-size: 1.1rem;
+    bottom: 20px;
+    left: 20px;
+  }
+
+  #scroll-top {
+    width: 42px;
+    height: 42px;
+    font-size: 1rem;
+    bottom: 20px;
+    right: 20px;
+  }
+
+  .notification-toast {
+    bottom: 80px;
+    padding: 12px 16px;
+  }
+
+  .notification-toast i {
+    font-size: 1.2rem;
+  }
+
+  .notification-toast-text h6 {
+    font-size: 0.8rem;
+  }
+}
+
+/* ----- TINY MOBILE (≤380px) ----- */
+@media (max-width: 380px) {
+  .hero-title {
+    font-size: 1.4rem;
+  }
+
+  .hero-image-placeholder {
+    max-width: 200px;
+  }
+
+  .navbar-brand {
+    font-size: 1.2rem;
+  }
+
+  .navbar-brand .brand-icon {
+    width: 35px;
+    height: 35px;
+    font-size: 1rem;
+  }
+
+  .brand-sub {
+    font-size: 0.5rem;
+  }
+}
+
+/* ----- PRINT STYLES ----- */
+@media print {
+  .main-header,
+  .top-bar,
+  #preloader,
+  #scroll-top,
+  .cart-float-btn,
+  .notification-toast,
+  .search-overlay {
+    display: none !important;
+  }
+
+  .hero {
+    min-height: auto;
+    padding: 50px 0;
+  }
+
+  .hero-overlay {
+    display: none;
+  }
+
+  .hero-title {
+    color: var(--color-dark);
+  }
+}
