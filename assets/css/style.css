@@ -426,6 +426,11 @@ img {
   margin-top: -2px;
 }
 
+.navbar-brand img {
+  height: 48px;
+  width: auto;
+}
+
 .nav-link {
   font-family: var(--font-heading);
   font-weight: 600;

@@ -83,6 +83,10 @@
     display: none;
   }
 
+  .navbar-brand img {
+    height: 42px;
+  }
+
   .hero {
     min-height: auto;
     padding: 120px 0 80px;
@@ -315,6 +319,10 @@
     left: 0%;
   }
 
+  .navbar-brand img {
+    height: 36px;
+  }
+
   .section-title {
     font-size: 1.3rem;
   }
@@ -430,6 +438,10 @@
     width: 35px;
     height: 35px;
     font-size: 1rem;
+  }
+
+  .navbar-brand img {
+    height: 30px;
   }
 
   .brand-sub {
